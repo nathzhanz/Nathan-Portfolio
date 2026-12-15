@@ -126,9 +126,18 @@
 <p class="pmap-c">Simulated sample log (main paths). Average time from Flagged to Submitted: 52.8 hours.</p>
 </figure><div class="block scope"><h4>Scope, honestly</h4><ul><li>Python automation, not UiPath or Power Platform</li><li>Drafts the broadcast, never sends it</li><li>Real runs build the real process map over time</li></ul></div></div><div class="shots n1"><button class="shot table" type="button" data-zoom="assets/mgt-terminal.webp" data-alt="Terminal run on demo data: a check, then 65 passing tests" aria-label="Enlarge: Terminal run on demo data: a check, then 65 passing tests"><img src="assets/mgt-terminal.webp" alt="Terminal run on demo data: a check, then 65 passing tests" width="1892" height="222" loading="lazy" decoding="async"></button></div><dl class="caps"><div><dt>Terminal run</dt><dd>On demo data (fictional members): a check, then 65 passing tests.</dd></div></dl></div>
 </details>
-<details class="row reveal" id="gyro" data-cats="mobile design">
+<details class="row reveal" id="ppm" data-cats="data">
   <summary>
     <span class="num">02</span>
+    <span class="txt"><span class="kind">Project · Process mining</span><strong>Permit Process Miner</strong><span class="one">Process mining on a real, public event log: map, bottlenecks, rework, automation candidates.</span><span class="key"><b>1,434</b> cases and 8,577 events from a real municipality</span></span>
+    <span class="thumb"><img src="assets/ppm-map.webp" alt="" width="1148" height="585" loading="lazy" decoding="async"></span>
+    <span class="plus" aria-hidden="true"></span>
+  </summary>
+  <div class="detail"><ul class="stats"><li><b>1,434</b><span>cases and 8,577 events from a real municipality</span></li><li><b>49</b><span>automated tests, 2 of them on the real log</span></li><li><b>13</b><span>UAT scenarios to test it yourself</span></li></ul><div class="blocks"><div class="block"><h4>The gap I wanted to close</h4><p>My first project mined a simulated log. This one runs on a real building-permit log, so the numbers are real.</p></div><div class="block"><h4>What I built</h4><p>A command-line tool that downloads the log, checks it by hash, and writes a report: process map, variants, bottlenecks, rework, automation candidates.</p></div><div class="block"><h4>Stack</h4><p>Python · pandas · pm4py · pytest</p></div><div class="block"><h4>Data source</h4><p>Buijs, J.C.A.M., 4TU.ResearchData, DOI 10.4121/12709127</p></div></div><div class="pills"><a class="pill" href="https://github.com/nathzhanz/process-mining-permit-analysis" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span></a><a class="pill" href="https://doi.org/10.4121/12709127" target="_blank" rel="noopener">Data source (DOI) <span aria-hidden="true">↗</span></a></div><div class="finds"><h4>What it found</h4><ul><li><b>49.7%</b><span>of cases follow the one most common path, out of 116 variants</span></li><li><b>86%</b><span>of the biggest handover&#x27;s time comes from its slowest 10% of occurrences</span></li><li><b>6.3%</b><span>of cases repeat a step (rework), most often step T06</span></li></ul></div><figure class="fig"><button class="shot wide" type="button" data-zoom="assets/ppm-map.webp" data-alt="Directly-follows graph of the real building-permit log" aria-label="Enlarge: Directly-follows graph of the real building-permit log"><img src="assets/ppm-map.webp" alt="Directly-follows graph of the real building-permit log" width="1148" height="585" loading="lazy" decoding="async"></button><figcaption><b>Directly-follows graph of the real log</b>, rendered from the generated report. How to read it: arrow numbers are the times a handover happened; 25 of 99 edges are shown; the biggest bottleneck is T05 to T06 (791 times).</figcaption></figure><div class="two-up even"><div class="block"><h4>How I checked the numbers</h4><ul><li>47 tests, most on a tiny log whose answers I worked out by hand first</li><li>pm4py's graph equals an independent pandas count on the real log</li><li>A separate script recomputes the headline numbers from the raw XML</li></ul></div><div class="block scope"><h4>Scope, honestly</h4><ul><li>Python and pm4py, not UiPath or Power Platform</li><li>Findings are descriptive, not causal</li><li>A gap includes processing time, so it is not pure waiting time</li><li>The automation ranking is a heuristic, not a verdict</li></ul></div></div><div class="shots n1"><button class="shot table" type="button" data-zoom="assets/ppm-pytest.webp" data-alt="pytest run: 49 tests passed" aria-label="Enlarge: pytest run: 49 tests passed"><img src="assets/ppm-pytest.webp" alt="pytest run: 49 tests passed" width="1677" height="405" loading="lazy" decoding="async"></button></div><dl class="caps"><div><dt>Test run</dt><dd>49 tests pass on my Windows machine, 2 of them on the real log.</dd></div></dl></div>
+</details>
+<details class="row reveal" id="gyro" data-cats="mobile design">
+  <summary>
+    <span class="num">03</span>
     <span class="txt"><span class="kind">Project · Mobile app</span><strong>GYRO</strong><span class="one">An offline-first workout tracker with routine folders, live sessions and automatic personal records.</span><span class="key"><b>5</b> main tabs</span></span>
     <span class="thumb"><img src="assets/gyro-1.webp" alt="" width="720" height="1516" loading="lazy" decoding="async"></span>
     <span class="plus" aria-hidden="true"></span>
@@ -137,7 +146,7 @@
 </details>
 <details class="row reveal" id="pembimbing" data-cats="data web">
   <summary>
-    <span class="num">03</span>
+    <span class="num">04</span>
     <span class="txt"><span class="kind">Project · Information retrieval</span><strong>Pembimbing.in</strong><span class="one">A search engine that ranks thesis supervisors for a topic idea and shows why each one fits.</span><span class="key"><b>24</b> lecturers</span></span>
     <span class="thumb"><img src="assets/ir-1.webp" alt="" width="900" height="956" loading="lazy" decoding="async"></span>
     <span class="plus" aria-hidden="true"></span>
@@ -146,7 +155,7 @@
 </details>
 <details class="row reveal" id="edutrack" data-cats="mobile">
   <summary>
-    <span class="num">04</span>
+    <span class="num">05</span>
     <span class="txt"><span class="kind">Project · App</span><strong>EduTrack</strong><span class="one">Android-based college assignment monitoring system, built with Kotlin.</span></span>
     <span class="thumb"><img src="assets/edutrack.webp" alt="" width="900" height="753" loading="lazy" decoding="async"></span>
     <span class="plus" aria-hidden="true"></span>
@@ -155,7 +164,7 @@
 </details>
 <details class="row reveal" id="grabsentix" data-cats="design">
   <summary>
-    <span class="num">05</span>
+    <span class="num">06</span>
     <span class="txt"><span class="kind">Project · UI design</span><strong>GrabSentix</strong><span class="one">A mobile app concept for sentiment analysis of Grab reviews, designed in Figma.</span></span>
     <span class="thumb"><img src="assets/grabsentix.webp" alt="" width="560" height="1160" loading="lazy" decoding="async"></span>
     <span class="plus" aria-hidden="true"></span>
@@ -164,7 +173,7 @@
 </details>
 <details class="row reveal" id="danamon" data-cats="design">
   <summary>
-    <span class="num">06</span>
+    <span class="num">07</span>
     <span class="txt"><span class="kind">Internship · UI/UX</span><strong>Mobile banking app design</strong><span class="one">UI/UX Digital Intern at Bank Danamon, May–July 2026.</span></span>
     <span class="thumb"><img src="assets/danamon.webp" alt="" width="1100" height="784" loading="lazy" decoding="async"></span>
     <span class="plus" aria-hidden="true"></span>
@@ -173,7 +182,7 @@
 </details>
 <details class="row reveal" id="hr-audit" data-cats="data">
   <summary>
-    <span class="num">07</span>
+    <span class="num">08</span>
     <span class="txt"><span class="kind">Data project</span><strong>HR data quality audit and performance drivers</strong><span class="one">Do age, experience, education and department explain employee performance?</span><span class="key"><b>791</b> rows, 6 columns</span></span>
     <span class="thumb"><img src="assets/hr-analytics.webp" alt="" width="900" height="461" loading="lazy" decoding="async"></span>
     <span class="plus" aria-hidden="true"></span>
@@ -182,7 +191,7 @@
 </details>
 <details class="row reveal" id="shopee" data-cats="data">
   <summary>
-    <span class="num">08</span>
+    <span class="num">09</span>
     <span class="txt"><span class="kind">Data project</span><strong>Shopee Brazil product analysis</strong><span class="one">Which product traits go with higher sales in a marketplace sample?</span></span>
     <span class="thumb"><img src="assets/shopee.webp" alt="" width="900" height="497" loading="lazy" decoding="async"></span>
     <span class="plus" aria-hidden="true"></span>
@@ -191,7 +200,7 @@
 </details>
 <details class="row reveal" id="cert" data-cats="data">
   <summary>
-    <span class="num">09</span>
+    <span class="num">10</span>
     <span class="txt"><span class="kind">Data project</span><strong>Certificate data audit and reconciliation</strong><span class="one">Checked participant data across sheets before certificates were issued. Personal data removed.</span><span class="key"><b>890</b> participant records</span></span>
     <span class="thumb"><img src="assets/cert-audit.webp" alt="" width="900" height="463" loading="lazy" decoding="async"></span>
     <span class="plus" aria-hidden="true"></span>
@@ -200,7 +209,7 @@
 </details>
 <details class="row reveal" id="olist" data-cats="data">
   <summary>
-    <span class="num">10</span>
+    <span class="num">11</span>
     <span class="txt"><span class="kind">Data project</span><strong>Olist e-commerce SQL analysis</strong><span class="one">Five business questions answered with SQL on a public Brazilian e-commerce dataset.</span><span class="key"><b>99,441</b> orders, 8 tables</span></span>
     <span class="thumb"><img src="assets/olist-q1.webp" alt="" width="632" height="340" loading="lazy" decoding="async"></span>
     <span class="plus" aria-hidden="true"></span>
@@ -209,7 +218,7 @@
 </details>
 <details class="row reveal" id="hris-db" data-cats="data">
   <summary>
-    <span class="num">11</span>
+    <span class="num">12</span>
     <span class="txt"><span class="kind">HR information system</span><strong>Member database for a student organization</strong><span class="one">70+ members, 11 majors, 3 intake batches from 2023 to 2025.</span><span class="key"><b>70+</b> members</span></span>
     <span class="thumb mini" aria-hidden="true"><b>70+</b></span>
     <span class="plus" aria-hidden="true"></span>
