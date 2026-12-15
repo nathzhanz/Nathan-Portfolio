@@ -97,9 +97,38 @@
       <button type="button" class="chip" data-f="mobile" aria-pressed="false">Mobile</button>
     </div>
     <div class="list" id="project-list">
-<details class="row reveal" id="gyro" data-cats="mobile design">
+<details class="row reveal" id="mgt" data-cats="data">
   <summary>
     <span class="num">01</span>
+    <span class="txt"><span class="kind">Project · Automation</span><strong>Member Goals Tracker</strong><span class="one">Python automation for a real HR process: read, check, draft, log, mine.</span><span class="key"><b>73</b> members read from 8 team workbooks</span></span>
+    <span class="thumb mini" aria-hidden="true"><b>65/65</b></span>
+    <span class="plus" aria-hidden="true"></span>
+  </summary>
+  <div class="detail"><ul class="stats"><li><b>73</b><span>members read from 8 team workbooks</span></li><li><b>65</b><span>automated tests, all passing</span></li><li><b>13</b><span>UAT scenarios to test it yourself</span></li></ul><div class="blocks"><div class="block"><h4>The problem</h4><p>Checking PDP and PGS for 70+ members across 8 team workbooks by hand is slow, easy to get wrong, and leaves no record.</p></div><div class="block"><h4>What I built</h4><p>A tool that reads the workbooks, flags what is missing, drafts the reminder broadcast, and logs every step so the process can be mined.</p></div><div class="block"><h4>Stack</h4><p>Python · pandas · openpyxl · pm4py · pytest</p></div></div><div class="pills"><a class="pill" href="https://github.com/nathzhanz/member-goals-tracker" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span></a></div><ol class="flow" aria-label="How it works"><li><b>1  Read</b><span>8 team .xlsx workbooks</span></li><li><b>2  Check</b><span>PGS answers, PDP boxes</span></li><li><b>3  Draft</b><span>Reminder text, never sent</span></li><li><b>4  Log</b><span>Append-only event log</span></li><li><b>5  Mine</b><span>Process map with pm4py</span></li></ol><div class="two-up"><figure class="pmap">
+<figcaption class="pmap-h">Process map from the event log</figcaption>
+<svg viewBox="0 0 640 250" role="img" aria-label="Process map. Checked to Flagged: 6 cases. Flagged to Reminder drafted: 6. Reminder drafted back to Checked: 14. Checked to Submitted: 5.">
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#2540D9"/></marker></defs>
+<g fill="none" stroke="#2540D9" stroke-width="2.5" marker-end="url(#ah)">
+<path d="M170 116H228"/><path d="M380 116H438"/>
+<path d="M515 90V40H95V88"/>
+<path d="M95 142V216H228"/>
+</g>
+<g font-family="DotGothic16,monospace" font-size="17" fill="#101842" text-anchor="middle">
+<text x="199" y="104">6</text><text x="409" y="104">6</text><text x="305" y="31">14</text><text x="112" y="190">5</text>
+</g>
+<g font-family="Fredoka,Nunito,sans-serif" font-weight="700" font-size="17" text-anchor="middle" fill="#fff">
+<rect x="20" y="90" width="150" height="52" rx="10" fill="#2540D9"/><text x="95" y="122">Checked</text>
+<rect x="230" y="90" width="150" height="52" rx="10" fill="#2540D9"/><text x="305" y="122">Flagged</text>
+<rect x="440" y="90" width="150" height="52" rx="10" fill="#2540D9"/><text x="515" y="122">Reminder drafted</text>
+<rect x="230" y="190" width="150" height="52" rx="10" fill="#0E7C66"/><text x="305" y="222">Submitted</text>
+</g>
+</svg>
+<p class="pmap-c">Simulated sample log (main paths). Average time from Flagged to Submitted: 52.8 hours.</p>
+</figure><div class="block scope"><h4>Scope, honestly</h4><ul><li>Python automation, not UiPath or Power Platform</li><li>Drafts the broadcast, never sends it</li><li>Real runs build the real process map over time</li></ul></div></div><div class="shots n1"><button class="shot table" type="button" data-zoom="assets/mgt-terminal.webp" data-alt="Terminal run on demo data: a check, then 65 passing tests" aria-label="Enlarge: Terminal run on demo data: a check, then 65 passing tests"><img src="assets/mgt-terminal.webp" alt="Terminal run on demo data: a check, then 65 passing tests" width="1892" height="222" loading="lazy" decoding="async"></button></div><dl class="caps"><div><dt>Terminal run</dt><dd>On demo data (fictional members): a check, then 65 passing tests.</dd></div></dl></div>
+</details>
+<details class="row reveal" id="gyro" data-cats="mobile design">
+  <summary>
+    <span class="num">02</span>
     <span class="txt"><span class="kind">Project · Mobile app</span><strong>GYRO</strong><span class="one">An offline-first workout tracker with routine folders, live sessions and automatic personal records.</span><span class="key"><b>5</b> main tabs</span></span>
     <span class="thumb"><img src="assets/gyro-1.webp" alt="" width="720" height="1516" loading="lazy" decoding="async"></span>
     <span class="plus" aria-hidden="true"></span>
@@ -108,7 +137,7 @@
 </details>
 <details class="row reveal" id="pembimbing" data-cats="data web">
   <summary>
-    <span class="num">02</span>
+    <span class="num">03</span>
     <span class="txt"><span class="kind">Project · Information retrieval</span><strong>Pembimbing.in</strong><span class="one">A search engine that ranks thesis supervisors for a topic idea and shows why each one fits.</span><span class="key"><b>24</b> lecturers</span></span>
     <span class="thumb"><img src="assets/ir-1.webp" alt="" width="900" height="956" loading="lazy" decoding="async"></span>
     <span class="plus" aria-hidden="true"></span>
@@ -117,7 +146,7 @@
 </details>
 <details class="row reveal" id="edutrack" data-cats="mobile">
   <summary>
-    <span class="num">03</span>
+    <span class="num">04</span>
     <span class="txt"><span class="kind">Project · App</span><strong>EduTrack</strong><span class="one">Android-based college assignment monitoring system, built with Kotlin.</span></span>
     <span class="thumb"><img src="assets/edutrack.webp" alt="" width="900" height="753" loading="lazy" decoding="async"></span>
     <span class="plus" aria-hidden="true"></span>
@@ -126,7 +155,7 @@
 </details>
 <details class="row reveal" id="grabsentix" data-cats="design">
   <summary>
-    <span class="num">04</span>
+    <span class="num">05</span>
     <span class="txt"><span class="kind">Project · UI design</span><strong>GrabSentix</strong><span class="one">A mobile app concept for sentiment analysis of Grab reviews, designed in Figma.</span></span>
     <span class="thumb"><img src="assets/grabsentix.webp" alt="" width="560" height="1160" loading="lazy" decoding="async"></span>
     <span class="plus" aria-hidden="true"></span>
@@ -135,7 +164,7 @@
 </details>
 <details class="row reveal" id="danamon" data-cats="design">
   <summary>
-    <span class="num">05</span>
+    <span class="num">06</span>
     <span class="txt"><span class="kind">Internship · UI/UX</span><strong>Mobile banking app design</strong><span class="one">UI/UX Digital Intern at Bank Danamon, May–July 2026.</span></span>
     <span class="thumb"><img src="assets/danamon.webp" alt="" width="1100" height="784" loading="lazy" decoding="async"></span>
     <span class="plus" aria-hidden="true"></span>
@@ -144,7 +173,7 @@
 </details>
 <details class="row reveal" id="hr-audit" data-cats="data">
   <summary>
-    <span class="num">06</span>
+    <span class="num">07</span>
     <span class="txt"><span class="kind">Data project</span><strong>HR data quality audit and performance drivers</strong><span class="one">Do age, experience, education and department explain employee performance?</span><span class="key"><b>791</b> rows, 6 columns</span></span>
     <span class="thumb"><img src="assets/hr-analytics.webp" alt="" width="900" height="461" loading="lazy" decoding="async"></span>
     <span class="plus" aria-hidden="true"></span>
@@ -153,7 +182,7 @@
 </details>
 <details class="row reveal" id="shopee" data-cats="data">
   <summary>
-    <span class="num">07</span>
+    <span class="num">08</span>
     <span class="txt"><span class="kind">Data project</span><strong>Shopee Brazil product analysis</strong><span class="one">Which product traits go with higher sales in a marketplace sample?</span></span>
     <span class="thumb"><img src="assets/shopee.webp" alt="" width="900" height="497" loading="lazy" decoding="async"></span>
     <span class="plus" aria-hidden="true"></span>
@@ -162,7 +191,7 @@
 </details>
 <details class="row reveal" id="cert" data-cats="data">
   <summary>
-    <span class="num">08</span>
+    <span class="num">09</span>
     <span class="txt"><span class="kind">Data project</span><strong>Certificate data audit and reconciliation</strong><span class="one">Checked participant data across sheets before certificates were issued. Personal data removed.</span><span class="key"><b>890</b> participant records</span></span>
     <span class="thumb"><img src="assets/cert-audit.webp" alt="" width="900" height="463" loading="lazy" decoding="async"></span>
     <span class="plus" aria-hidden="true"></span>
@@ -171,7 +200,7 @@
 </details>
 <details class="row reveal" id="olist" data-cats="data">
   <summary>
-    <span class="num">09</span>
+    <span class="num">10</span>
     <span class="txt"><span class="kind">Data project</span><strong>Olist e-commerce SQL analysis</strong><span class="one">Five business questions answered with SQL on a public Brazilian e-commerce dataset.</span><span class="key"><b>99,441</b> orders, 8 tables</span></span>
     <span class="thumb"><img src="assets/olist-q1.webp" alt="" width="632" height="340" loading="lazy" decoding="async"></span>
     <span class="plus" aria-hidden="true"></span>
@@ -180,7 +209,7 @@
 </details>
 <details class="row reveal" id="hris-db" data-cats="data">
   <summary>
-    <span class="num">10</span>
+    <span class="num">11</span>
     <span class="txt"><span class="kind">HR information system</span><strong>Member database for a student organization</strong><span class="one">70+ members, 11 majors, 3 intake batches from 2023 to 2025.</span><span class="key"><b>70+</b> members</span></span>
     <span class="thumb mini" aria-hidden="true"><b>70+</b></span>
     <span class="plus" aria-hidden="true"></span>
